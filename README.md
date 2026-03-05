@@ -2,6 +2,12 @@
 <p align="center"><b>Weaponizing LLMs for Cognitive Auditing and Asymmetric Execution</b></p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-black.svg" alt="License">
+  <img src="https://img.shields.io/badge/build-passing-black.svg" alt="Build">
+  <img src="https://img.shields.io/badge/version-1.0.0-black.svg" alt="Version">
+</p>
+
+<p align="center">
   <a href="#philosophy">Philosophy</a> •
   <a href="#how-to-use-this-framework">Usage</a> •
   <a href="#module-1-the-architecture-of-productive-friction">Module 1</a> •
